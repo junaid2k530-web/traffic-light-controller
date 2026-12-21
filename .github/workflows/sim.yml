@@ -1,0 +1,17 @@
+name: simulation
+
+on: [push, pull_request]
+
+jobs:
+  icarus:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Run testbench (T1-T8)
+        run: make sim
+      - name: Run EDA Playground single-file version
+        run: |
+          iverilog -g2012 -o build/eda eda_playground/design.sv eda_playground/testbench.sv
+          cd build && vvp eda | tee eda.log && grep -q "ALL TESTS PASSED" eda.log

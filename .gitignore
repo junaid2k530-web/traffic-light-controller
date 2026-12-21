@@ -1,0 +1,16 @@
+# Simulation output
+build/
+sim_run/
+*.vcd
+*.wdb
+
+# Vivado generated files (rebuild with create_project.tcl)
+vivado/
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+xsim.dir/
+webtalk*
+*.backup.*

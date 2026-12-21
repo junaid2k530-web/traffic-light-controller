@@ -1,0 +1,32 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Wed Dec 16 20:59:48 2026
+| Host         : MKT-Faisal running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file D:/claude/traffic_light_controller/docs/util_hier.txt
+| Design       : top
+| Device       : 7a35tcpg236-1
+| Design State : Synthesized
+--------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------+---------------+------------+------------+---------+------+-----+--------+--------+--------------+
+|  Instance |     Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++-----------+---------------+------------+------------+---------+------+-----+--------+--------+--------------+
+| top       |         (top) |         55 |         55 |       0 |    0 |  40 |      0 |      0 |            0 |
+|   (top)   |         (top) |          1 |          1 |       0 |    0 |   1 |      0 |      0 |            0 |
+|   u_div   | clock_divider |         21 |         21 |       0 |    0 |  28 |      0 |      0 |            0 |
+|   u_fsm   |   traffic_fsm |         15 |         15 |       0 |    0 |   5 |      0 |      0 |            0 |
+|   u_seg   |     seven_seg |         10 |         10 |       0 |    0 |   0 |      0 |      0 |            0 |
+|   u_timer |         timer |          8 |          8 |       0 |    0 |   6 |      0 |      0 |            0 |
++-----------+---------------+------------+------------+---------+------+-----+--------+--------+--------------+
+
+
